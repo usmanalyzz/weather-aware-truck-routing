@@ -1,5 +1,7 @@
 from .base import *  # noqa: F403
 
+import utils.transport
+import utils.session
 DEBUG = False
 SECRET_KEY = "test-only-key"
 ALLOWED_HOSTS = ["testserver"]
